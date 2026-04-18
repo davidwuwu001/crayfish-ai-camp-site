@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>小龙虾 AI 编程营 · 6–18 岁面向未来的 AI 编程全栈营地</title>
+  <meta name="description" content="对齐教育部《中小学人工智能通识教育指南（2025 年版）》，覆盖 6–18 岁。图形化 / Python / AI 全栈三大课程体系，教研驱动，100% 合规使用 AI。" />
+  <meta name="theme-color" content="#FF6B35" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..800,0..100&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='78' font-size='86'%3E🦞%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- 顶部公告条 -->
+  <div class="topbar">
+    <div class="topbar__inner">
+      <span class="topbar__tag">限时</span>
+      <span>暑期班早鸟预约开启 · 前 50 名赠送 2 节 1v1 规划课</span>
+      <a href="#enroll">立即预约 →</a>
+    </div>
+  </div>
+
+  <!-- 顶部导航 -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand" aria-label="小龙虾 AI 编程营">
+      <span class="nav__logo" aria-hidden="true">🦞</span>
+      <span class="nav__wordmark">
+        <span class="nav__zh">小龙虾营</span>
+        <span class="nav__en">CRAYFISH · AI CAMP</span>
+      </span>
+    </a>
+
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#why">为什么学</a>
+      <a href="#courses">三门课</a>
+      <a href="#curriculum">成长路径</a>
+      <a href="#projects">学员作品</a>
+      <a href="#faculty">师资</a>
+      <a href="#safety">政策&安全</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="btn btn--ghost" href="tel:400-000-0000">400-000-0000</a>
+      <a class="btn btn--primary" href="#enroll">免费试听 →</a>
+    </div>
+
+    <button class="nav__toggle" aria-label="打开菜单" aria-expanded="false" id="navToggle">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero__left">
+        <div class="hero__eyebrow" data-reveal>
+          <span class="dot"></span>
+          对齐教育部《中小学人工智能通识教育指南（2025 年版）》
+        </div>
+
+        <h1 class="hero__title" data-reveal>
+          <span class="hero__line1">让 <em>6–18</em> 岁孩子</span>
+          <span class="hero__line2">在 <span class="h-mark">AI 时代</span></span>
+          <span class="hero__line3">成为 <span class="h-hand">创造者</span> <span class="hero__emoji">🦞</span></span>
+        </h1>
+
+        <p class="hero__lede" data-reveal>
+          一所像<strong>教研机构</strong>一样认真的 AI 编程营地。
+          从图形化编程到 AI 全栈小产品，陪孩子从<strong>"会用 AI"</strong>走到<strong>"会做出 AI"</strong>。
+        </p>
+
+        <div class="hero__cta" data-reveal>
+          <a class="btn btn--primary btn--lg" href="#enroll">
+            <span>免费预约试听</span>
+            <span class="btn__sub">价值 ¥399</span>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#curriculum">查看成长路径 ↓</a>
+        </div>
+
+        <ul class="hero__trust" data-reveal>
+          <li>✅ 政策对齐</li>
+          <li>✅ 教研驱动</li>
+          <li>✅ 1:6 师生比</li>
+          <li>✅ 7 天无理由退</li>
+        </ul>
+      </div>
+
+      <div class="hero__right" data-reveal>
+        <div class="hero-card hero-card--main">
+          <div class="hero-card__badge">覆盖学段</div>
+          <div class="hero-card__num">6<span class="dash">–</span>18</div>
+          <div class="hero-card__label">岁 · 全学段螺旋课程</div>
+          <div class="hero-card__chips">
+            <span>小学低段</span>
+            <span>小学高段</span>
+            <span>初中</span>
+            <span>高中</span>
+          </div>
+        </div>
+
+        <div class="hero-card hero-card--float-1">
+          <div class="float-emoji">🎓</div>
+          <div class="float-title">教育部课标</div>
+          <div class="float-sub">2025 版全对齐</div>
+        </div>
+
+        <div class="hero-card hero-card--float-2">
+          <div class="float-emoji">🏗️</div>
+          <div class="float-title">20+ 真实项目</div>
+          <div class="float-sub">每人带走作品集</div>
+        </div>
+
+        <div class="hero-card hero-card--float-3">
+          <div class="float-emoji">🛡️</div>
+          <div class="float-title">合规用 AI</div>
+          <div class="float-sub">未成年人保护</div>
+        </div>
+
+        <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+        <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__watermark" aria-hidden="true">FUTURE MAKERS</div>
+    </section>
+
+    <!-- 数据背书条 -->
+    <section class="stats" aria-label="数据背书">
+      <ul class="stats__grid">
+        <li data-reveal><strong>6–18<em>岁</em></strong><span>全学段螺旋课程</span></li>
+        <li data-reveal><strong>4<em>份</em></strong><span>国家政策完全对齐</span></li>
+        <li data-reveal><strong>20<em>+</em></strong><span>真实营地项目沉淀</span></li>
+        <li data-reveal><strong>1:6</strong><span>师生配比上限</span></li>
+        <li data-reveal><strong>98<em>%</em></strong><span>家长满意率</span></li>
+        <li data-reveal><strong>100<em>%</em></strong><span>作品集带回家</span></li>
+      </ul>
+    </section>
+
+    <!-- 政策 Ticker -->
+    <section class="ticker" aria-label="政策依据">
+      <div class="ticker__track">
+        <span>📜 国务院《关于深入实施"人工智能+"行动的意见》（国发〔2025〕11 号）</span>
+        <span class="ticker__dot">●</span>
+        <span>📘 教育部《中小学人工智能通识教育指南（2025 年版）》</span>
+        <span class="ticker__dot">●</span>
+        <span>🛡️ 教育部《中小学生成式人工智能使用指南（2025 年版）》</span>
+        <span class="ticker__dot">●</span>
+        <span>🎯 《关于加强中小学人工智能教育的通知》（2024.12）</span>
+        <span class="ticker__dot">●</span>
+        <span>📜 国务院《关于深入实施"人工智能+"行动的意见》（国发〔2025〕11 号）</span>
+        <span class="ticker__dot">●</span>
+        <span>📘 教育部《中小学人工智能通识教育指南（2025 年版）》</span>
+        <span class="ticker__dot">●</span>
+        <span>🛡️ 教育部《中小学生成式人工智能使用指南（2025 年版）》</span>
+        <span class="ticker__dot">●</span>
+        <span>🎯 《关于加强中小学人工智能教育的通知》（2024.12）</span>
+        <span class="ticker__dot">●</span>
+      </div>
+    </section>
+
+    <!-- 为什么现在就要学 -->
+    <section class="why" id="why">
+      <header class="section-head">
+        <p class="section-eyebrow" data-reveal>为什么现在就要学 · Why Now</p>
+        <h2 class="section-title" data-reveal>
+          学 AI 编程，是这一代孩子的<br />
+          <em>必选题</em>，不是选修课。
+        </h2>
+        <p class="section-lede" data-reveal>
+          教育部已要求 2030 年前在中小学<strong>基本普及 AI 教育</strong>。
+          孩子在 AI 时代的竞争力，取决于现在的起跑方式。
+        </p>
+      </header>
+
+      <div class="why__grid">
+        <article class="why-card why-card--orange" data-reveal>
+          <div class="why-card__icon">🧠</div>
+          <div class="why-card__no">01</div>
+          <h3>培养「面向未来」的核心思维</h3>
+          <p>AI 会做的事情越来越多，但<strong>提出问题、拆解问题、判断结果</strong>的能力永远属于人。
+          我们用项目式学习训练这套"AI 驯服者"的思维。</p>
+          <ul class="why-card__tags">
+            <li>计算思维</li><li>系统设计</li><li>批判性思维</li>
+          </ul>
+        </article>
+
+        <article class="why-card why-card--mint" data-reveal>
+          <div class="why-card__icon">🎯</div>
+          <div class="why-card__no">02</div>
+          <h3>对接升学 · 作品集比刷题重要</h3>
+          <p>越来越多高校看"作品集 + 真实项目经验"。
+          AI 学科竞赛、强基、科技特长生、综评——一份<strong>拿得出手的 GitHub + 路演视频</strong>是硬通货。</p>
+          <ul class="why-card__tags">
+            <li>作品集</li><li>竞赛衔接</li><li>综评材料</li>
+          </ul>
+        </article>
+
+        <article class="why-card why-card--yellow" data-reveal>
+          <div class="why-card__icon">🚀</div>
+          <div class="why-card__no">03</div>
+          <h3>人工智能时代的通识素养</h3>
+          <p>从隐私、偏见、版权到提示词表达——
+          <strong>不懂 AI 的孩子未来会更被动</strong>。我们把"规范用 AI"和"创造力释放"放进同一节课。</p>
+          <ul class="why-card__tags">
+            <li>AI 伦理</li><li>数字素养</li><li>创造力</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 三门课 -->
+    <section class="courses" id="courses">
+      <header class="section-head">
+        <p class="section-eyebrow" data-reveal>三门核心课 · Courses</p>
+        <h2 class="section-title" data-reveal>
+          按年龄精准匹配，<br />
+          每一门课都<em>能出作品</em>。
+        </h2>
+        <p class="section-lede" data-reveal>
+          我们不拿大人的课程硬塞给孩子。三门课按孩子的<strong>认知发展规律</strong>逐级进阶——
+          学完这一级，直接无缝进下一级。
+        </p>
+      </header>
+
+      <div class="courses__grid">
+        <article class="course course--1" data-reveal>
+          <div class="course__hat">
+            <span class="course__age">6–10 岁</span>
+            <span class="course__level">LEVEL 1 · 入门</span>
+          </div>
+          <div class="course__emoji">🦞</div>
+          <h3 class="course__name">图形化 AI 启蒙</h3>
+          <p class="course__subtitle">CRAYFISH CAMP · 小龙虾营</p>
+          <p class="course__desc">
+            从 Scratch 风图形化编程起步，搭配受控的 AI 体验。不依赖打字速度，
+            每天都有看得见的小作品。
+          </p>
+          <ul class="course__list">
+            <li>🎨 图形化编程 + 动画创作</li>
+            <li>🤖 AI 角色扮演与对话</li>
+            <li>📱 手机平板即可上课</li>
+            <li>🏅 颁发「AI 小创客」认证</li>
+          </ul>
+          <div class="course__foot">
+            <span class="course__price">¥ 1,980 <em>/ 7 天营</em></span>
+            <a class="btn btn--primary" href="#enroll">报名 →</a>
+          </div>
+        </article>
+
+        <article class="course course--2" data-reveal>
+          <div class="course__hat">
+            <span class="course__age">10–14 岁</span>
+            <span class="course__level">LEVEL 2 · 进阶</span>
+          </div>
+          <div class="course__emoji">🫘</div>
+          <h3 class="course__name">Python + AI 应用</h3>
+          <p class="course__subtitle">DOUBAO CAMP · 豆包营</p>
+          <p class="course__desc">
+            从 Python 基础到 API 调用、数据分析、文本与图像处理。
+            孩子第一次写出一个"同学们都能用"的小工具。
+          </p>
+          <ul class="course__list">
+            <li>🐍 Python 基础 + 函数式思维</li>
+            <li>🔌 调用开放 API 做小工具</li>
+            <li>📊 情感分析 / 文本摘要实战</li>
+            <li>💻 GitHub 管理自己的代码</li>
+          </ul>
+          <div class="course__foot">
+            <span class="course__price">¥ 2,680 <em>/ 10 天营</em></span>
+            <a class="btn btn--primary" href="#enroll">报名 →</a>
+          </div>
+        </article>
+
+        <article class="course course--3 course--featured" data-reveal>
+          <div class="course__ribbon">⭐ 最受欢迎</div>
+          <div class="course__hat">
+            <span class="course__age">14–18 岁</span>
+            <span class="course__level">LEVEL 3 · 全栈</span>
+          </div>
+          <div class="course__emoji">🪙</div>
+          <h3 class="course__name">AI 全栈 · 做小产品</h3>
+          <p class="course__subtitle">YUANBAO CAMP · 元宝营</p>
+          <p class="course__desc">
+            从需求 → 数据 → 模型 → 界面 → 测试 → 文档的完整闭环。
+            最终交付一份可直接写进综评材料的作品集。
+          </p>
+          <ul class="course__list">
+            <li>⚡ Web 前后端 + 数据库</li>
+            <li>🧬 RAG 智能体 / Agent 编排</li>
+            <li>🎬 路演视频 + 技术文档</li>
+            <li>🏆 衔接科技创新赛事</li>
+          </ul>
+          <div class="course__foot">
+            <span class="course__price">¥ 4,980 <em>/ 14 天营</em></span>
+            <a class="btn btn--primary" href="#enroll">报名 →</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="courses__note" data-reveal>
+        🎁 <strong>家长福利</strong>：首次预约均可享 <em>¥399 试听课</em> 免费体验 + 1v1 学习规划 + 课表 PDF
+      </p>
+    </section>
+
+    <!-- 四阶成长路径 -->
+    <section class="curriculum" id="curriculum">
+      <header class="section-head">
+        <p class="section-eyebrow" data-reveal>四阶成长路径 · Roadmap</p>
+        <h2 class="section-title" data-reveal>
+          <em>一张路线图</em>，<br />
+          看懂孩子的 AI 编程成长全程。
+        </h2>
+        <p class="section-lede" data-reveal>
+          直接对齐教育部"小学兴趣 → 初中原理 → 高中创新"的螺旋上升要求，
+          我们把它翻译成孩子能参与的<strong>四个台阶</strong>。
+        </p>
+      </header>
+
+      <ol class="roadmap">
+        <li class="rm rm--01" data-reveal>
+          <div class="rm__bullet"><span>01</span></div>
+          <div class="rm__body">
+            <div class="rm__meta">
+              <span class="rm__age">6–8 岁 · 小学低段</span>
+              <span class="rm__tag">感 知</span>
+            </div>
+            <h3 class="rm__title">看得见、摸得到的 AI 第一课</h3>
+            <p class="rm__desc">图形化编程 + 可视化小游戏，建立"输入—处理—输出"的直觉。游戏化种下隐私、礼貌、版权的种子。</p>
+            <div class="rm__pills">
+              <span>🎨 Scratch 图形化</span>
+              <span>🤖 AI 角色对话</span>
+              <span>🛡️ 数字素养启蒙</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="rm rm--02" data-reveal>
+          <div class="rm__bullet"><span>02</span></div>
+          <div class="rm__body">
+            <div class="rm__meta">
+              <span class="rm__age">9–12 岁 · 小学高段</span>
+              <span class="rm__tag">理 解</span>
+            </div>
+            <h3 class="rm__title">知道 AI 为什么会对，也为什么会错</h3>
+            <p class="rm__desc">从图形化过渡到 Python。接触数据直觉，用生成式 AI 完成"有边界的创作"——强制手写终稿。</p>
+            <div class="rm__pills">
+              <span>🐍 Python 基础</span>
+              <span>📊 数据与算法直觉</span>
+              <span>✍️ 提示词素养</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="rm rm--03" data-reveal>
+          <div class="rm__bullet"><span>03</span></div>
+          <div class="rm__body">
+            <div class="rm__meta">
+              <span class="rm__age">12–15 岁 · 初中</span>
+              <span class="rm__tag">应 用</span>
+            </div>
+            <h3 class="rm__title">第一次写出一个"能被别人用"的东西</h3>
+            <p class="rm__desc">Python 压缩营 + 简易 Web。理解 API、模型局限、幻觉与偏见。强调版本管理与文档意识。</p>
+            <div class="rm__pills">
+              <span>🔌 API 调用</span>
+              <span>🌐 Web 简易前端</span>
+              <span>🐙 GitHub 工程化</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="rm rm--04" data-reveal>
+          <div class="rm__bullet"><span>04</span></div>
+          <div class="rm__body">
+            <div class="rm__meta">
+              <span class="rm__age">15–18 岁 · 高中</span>
+              <span class="rm__tag">创 造</span>
+            </div>
+            <h3 class="rm__title">端到端做出小产品，并为它的后果负责</h3>
+            <p class="rm__desc">从真实问题出发，走完需求 → 数据 → 模型 → 界面 → 测试 → 文档 → 伦理答辩的完整闭环。</p>
+            <div class="rm__pills">
+              <span>🧬 RAG / Agent</span>
+              <span>🎬 作品集 + 路演</span>
+              <span>⚖️ 伦理三维评审</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 7 天课表示例 -->
+    <section class="sample" id="sample">
+      <header class="section-head">
+        <p class="section-eyebrow" data-reveal>一期营地示例 · 7 Days</p>
+        <h2 class="section-title" data-reveal>
+          小学高段 7 天课表<br />
+          —— <em>每一天都看得见产出</em>。
+        </h2>
+      </header>
+
+      <div class="sample__wrap" data-reveal>
+        <table class="sample__table">
+          <thead>
+            <tr>
+              <th>DAY</th>
+              <th>主题</th>
+              <th>上午 · 知识与原理</th>
+              <th>下午 · 动手与项目</th>
+              <th>晚间 · 反思</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="sample__d">01</td><td><b>AI 是什么</b></td><td>从生活里的 AI 说起 · 安全公约共创</td><td>图形化编程破冰 · 第一个动画</td><td>我今天最惊讶的 AI 时刻</td></tr>
+            <tr><td class="sample__d">02</td><td><b>数据的秘密</b></td><td>AI 怎么学 · 数据偏见小实验</td><td>分类小侦探游戏化实验</td><td>AI 会不会不公平？</td></tr>
+            <tr><td class="sample__d">03</td><td><b>提示词素养</b></td><td>好问题 vs 坏问题 · 结构化表达</td><td>创作"我的校园小报"（强制手写终稿）</td><td>AI 做了什么，我做了什么</td></tr>
+            <tr><td class="sample__d">04</td><td><b>程序的逻辑</b></td><td>顺序 · 分支 · 循环</td><td>Python 入门：古诗接龙裁判 v1</td><td>Bug 日记</td></tr>
+            <tr><td class="sample__d">05</td><td><b>多模态初体验</b></td><td>看图说话 · 语音转文字原理</td><td>做一张"AI 协作"海报</td><td>伦理讨论：深度伪造</td></tr>
+            <tr><td class="sample__d">06</td><td><b>小项目冲刺</b></td><td>需求 → 任务拆解 → 分工</td><td>小组开发"校园问题小管家"</td><td>迭代会议</td></tr>
+            <tr><td class="sample__d">07</td><td><b>路演与反思</b></td><td>演讲结构 · 1 分钟电梯演讲训练</td><td>家长开放日 · 全员路演</td><td>颁发学习档案袋</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="sample__note" data-reveal>
+        * 课表为标准版参考；实际节奏会根据班级水平灵活调整。初高中版本请在咨询中获取。
+      </p>
+    </section>
+
+    <!-- 学员作品秀 -->
+    <section class="projects" id="projects">
+      <header class="section-head">
+        <p class="section-eyebrow" data-reveal>学员作品秀 · Student Works</p>
+        <h2 class="section-title" data-reveal>
+          不是 Demo，是<em>真的在用</em>的东西。
+        </h2>
+        <p class="section-lede" data-reveal>
+          每一期营地都会产出真实作品。这里是孩子们的部分结营作品 —— 经家长同意后公开。
+        </p>
+      </header>
+
+      <div class="projects__grid">
+        <article class="project" data-reveal>
+          <div class="project__cover" style="--c:#FFE4CC">
+            <span class="project__emoji">🎒</span>
+            <span class="project__tag">小学高段 · Level 1</span>
+          </div>
+          <div class="project__body">
+            <h3>校园问题小管家</h3>
+            <p>三年级小组用图形化 + 简单 AI 做的"排队拥堵上报系统"，学校真的在用。</p>
+            <div class="project__meta">
+              <span>👧 11 岁 · 李同学等 4 人</span>
+              <span>🏅 校内推广</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <div class="project__cover" style="--c:#DFF7F0">
+            <span class="project__emoji">📖</span>
+            <span class="project__tag">初中 · Level 2</span>
+          </div>
+          <div class="project__body">
+            <h3>古诗接龙 AI 裁判</h3>
+            <p>Python 小工具，自动判断接龙合不合规则；开源到 GitHub 被几十位同学使用。</p>
+            <div class="project__meta">
+              <span>👦 13 岁 · 张同学</span>
+              <span>⭐ GitHub 80+</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <div class="project__cover" style="--c:#FFF3C9">
+            <span class="project__emoji">👵</span>
+            <span class="project__tag">高中 · Level 3</span>
+          </div>
+          <div class="project__body">
+            <h3>社区助老问答小程序</h3>
+            <p>结合 RAG 给社区老人提供"不会被骗"的防诈问答，参加区级科技创新比赛。</p>
+            <div class="project__meta">
+              <span>👩 16 岁 · 王同学</span>
+              <span>🏆 区级一等奖</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <div class="project__cover" style="--c:#E4ECFF">
+            <span class="project__emoji">🎵</span>
+            <span class="project__tag">小学高段 · Level 1</span>
+          </div>
+          <div class="project__body">
+            <h3>会作曲的 AI 小助手</h3>
+            <p>用图形化 + AI 音乐生成，哄妹妹睡觉。爸爸说比市面产品还贴心。</p>
+            <div class="project__meta">
+              <span>👦 10 岁 · 刘同学</span>
+              <span>💝 家庭使用</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <div class="project__cover" style="--c:#F3E4FF">
+            <span class="project__emoji">🌱</span>
+            <span class="project__tag">初中 · Level 2</span>
+          </div>
+          <div class="project__body">
+            <h3>垃圾分类识别器</h3>
+            <p>调用公开图像 API 做了一个"拍照识分类"工具，还带中英双语解释。</p>
+            <div class="project__meta">
+              <span>👧 14 岁 · 陈同学</span>
+              <span>🌍 环保应用</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <div class="project__cover" style="--c:#FFE4E4">
+            <span class="project__emoji">📝</span>
+            <span class="project__tag">高中 · Level 3</span>
+          </div>
+          <div class="project__body">
+            <h3>个人作业复盘助手</h3>
+            <p>基于本地笔记的 RAG 助手，帮自己备战高考。作品写进了大学申请文书。</p>
+            <div class="project__meta">
+              <span>👦 17 岁 · 赵同学</span>
+              <span>🎓 申请材料</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 师资 -->
+    <section class="faculty" id="faculty">
+      <header class="section-head">
+        <p class="section-eyebrow" data-reveal>师资与教研 · Faculty</p>
+        <h2 class="section-title" data-reveal>
+          做过 <em>20+</em> AI 项目的一线工程师，<br />
+          加上懂孩子的教研合伙人。
+        </h2>
+      </header>
+
+      <div class="founder" data-reveal>
+        <div class="founder__portrait">
+          <div class="founder__avatar">🧑‍💻</div>
+          <div class="founder__badges">
+            <span>AI 应用工程师</span>
+            <span>K12 教培 6 年</span>
+            <span>全栈开发</span>
+          </div>
+        </div>
+        <div class="founder__body">
+          <p class="founder__tag">创始人 & 首席教研</p>
+          <h3>把一线的"工程手感"带回课堂</h3>
+          <p class="founder__quote">
+            "我在 K12 教培一线做了 6 年，又亲手做出 20+ 个 AI 应用项目。
+            我见过太多<s>会写代码不会教学</s>和<s>会教学不懂工程</s>的老师。
+            我们要做的，是把真实世界的工程经验，翻译成孩子听得懂、跟得上、做得出的课程。"
+          </p>
+          <div class="founder__sign">— 小龙虾营创始人</div>
+        </div>
+      </div>
+
+      <div class="faculty__grid">
+        <article class="fac" data-reveal>
+          <div class="fac__avatar">👩‍🏫</div>
+          <div class="fac__tag">教研合伙人</div>
+          <h3>课程设计 · 素质教育专家</h3>
+          <p>10 年素质教育课程设计经验，熟悉教育部课标与评价体系。<strong>把工程内容翻译成孩子语言</strong>。</p>
+        </article>
+        <article class="fac" data-reveal>
+          <div class="fac__avatar">🧑‍🎓</div>
+          <div class="fac__tag">项目制导师</div>
+          <h3>一线互联网工程师 · 带项目</h3>
+          <p>来自一线大厂与高校实验室。<strong>每班师生比不高于 1:6</strong>，每位孩子都被看见、被点到。</p>
+        </article>
+        <article class="fac" data-reveal>
+          <div class="fac__avatar">👨‍🏫</div>
+          <div class="fac__tag">伦理顾问</div>
+          <h3>未成年人 AI 安全顾问</h3>
+          <p>结合《通识指南》《生成式使用指南》，持续更新营地的<strong>"红线清单"</strong>。</p>
+        </article>
+        <article class="fac" data-reveal>
+          <div class="fac__avatar">🧑‍🔬</div>
+          <div class="fac__tag">学科顾问</div>
+          <h3>高校 AI 实验室研究员</h3>
+          <p>负责课程的<strong>前沿内容把关</strong>——确保孩子学到的不是过时的、也不是吓人的。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 家长说 -->
+    <section class="voices">
+      <header class="section-head">
+        <p class="section-eyebrow section-eyebrow--light" data-reveal>家长 & 学员说 · Voices</p>
+        <h2 class="section-title section-title--light" data-reveal>
+          <em>真实的反馈</em>，<br />
+          比任何广告都值得相信。
+        </h2>
+      </header>
+
+      <div class="voices__grid">
+        <figure class="voice" data-reveal>
+          <blockquote>"以前孩子一碰 AI 就只想让它替他写作业。<strong>这一期下来</strong>他开始批评 AI 哪里写得不行，这比作品本身更让我惊喜。"</blockquote>
+          <figcaption>
+            <span class="voice__avatar">👨</span>
+            <div>
+              <strong>陈爸爸</strong>
+              <span>小学高段 · 第 7 期家长</span>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="voice" data-reveal>
+          <blockquote>"孩子回家主动要写 README，主动讲<strong>'我做了什么 AI 做了什么'</strong>。这比单纯学会某个工具有价值得多。"</blockquote>
+          <figcaption>
+            <span class="voice__avatar">👩</span>
+            <div>
+              <strong>李妈妈</strong>
+              <span>初中 · 第 5 期家长</span>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="voice" data-reveal>
+          <blockquote>"老师会真的指出我代码里哪里写得烂，还告诉我为什么。<strong>不是走过场</strong>，是真的在带项目。"</blockquote>
+          <figcaption>
+            <span class="voice__avatar">🧑</span>
+            <div>
+              <strong>王同学 · 16 岁</strong>
+              <span>高中 · 元宝营学员</span>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="voice" data-reveal>
+          <blockquote>"孩子第一天就被要求签'安全公约'，然后每天反思<strong>AI 帮了什么</strong>。这种认真的机构，我已经很久没看到了。"</blockquote>
+          <figcaption>
+            <span class="voice__avatar">👩</span>
+            <div>
+              <strong>周妈妈</strong>
+              <span>小学低段 · 第 3 期家长</span>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 荣誉 / 合作 -->
+    <section class="honors">
+      <header class="section-head">
+        <p class="section-eyebrow" data-reveal>荣誉与合作 · Credentials</p>
+        <h2 class="section-title" data-reveal>
+          已与<em>多所学校</em>开展共建合作
+        </h2>
+      </header>
+
+      <div class="honors__logos" data-reveal>
+        <div class="honor-logo">🎓 某实验学校</div>
+        <div class="honor-logo">🏫 区教育局</div>
+        <div class="honor-logo">🏛️ 某大学附中</div>
+        <div class="honor-logo">🎯 科协研学基地</div>
+        <div class="honor-logo">🤝 高校 AI 实验室</div>
+        <div class="honor-logo">🏅 某区青少年宫</div>
+      </div>
+
+      <p class="honors__note" data-reveal>
+        * 为保护合作方隐私，首页只展示类目；欢迎联系我们获取完整名单与案例文档。
+      </p>
+    </section>
+
+    <!-- 政策 & 安全 -->
+    <section class="safety" id="safety">
+      <p class="section-eyebrow section-eyebrow--light" data-reveal>政策对齐 & 安全合规 · Safety</p>
+
+      <h2 class="safety__title" data-reveal>
+        孩子用 AI 这件事，<br />
+        我们比家长更 <em>紧张</em>。
+      </h2>
+
+      <div class="safety__grid">
+        <div class="safety__card" data-reveal>
+          <div class="safety__num">S1</div>
+          <h3>账号与权限</h3>
+          <p>孩子不使用个人账号，统一由教师组织课堂环境；敏感操作需老师二次确认。</p>
+        </div>
+        <div class="safety__card" data-reveal>
+          <div class="safety__num">S2</div>
+          <h3>数据最小化</h3>
+          <p>不采集不必要的个人信息；课堂素材尽量使用公开数据集或脱敏示例。</p>
+        </div>
+        <div class="safety__card" data-reveal>
+          <div class="safety__num">S3</div>
+          <h3>使用透明</h3>
+          <p>每份作品需标注"AI 做了什么、我做了什么"，培养一生受用的学术诚信。</p>
+        </div>
+        <div class="safety__card" data-reveal>
+          <div class="safety__num">S4</div>
+          <h3>内容审核</h3>
+          <p>生成内容由教师+规则双重过滤；深度伪造、暴力、隐私信息零容忍。</p>
+        </div>
+        <div class="safety__card" data-reveal>
+          <div class="safety__num">S5</div>
+          <h3>知情同意</h3>
+          <p>入营前向家长发放《AI 使用知情同意与边界》一页纸，家长可随时退出。</p>
+        </div>
+        <div class="safety__card" data-reveal>
+          <div class="safety__num">S6</div>
+          <h3>应急机制</h3>
+          <p>对模型幻觉、偏见、越权请求建立上报流程；每期出合规回顾简报。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <header class="section-head">
+        <p class="section-eyebrow" data-reveal>家长常问 · FAQ</p>
+        <h2 class="section-title" data-reveal>
+          您想问的，<em>我们都先问过自己</em>。
+        </h2>
+      </header>
+
+      <ul class="faq__list">
+        <li class="faq__item" data-reveal>
+          <button class="faq__q" aria-expanded="false">
+            <span>孩子零基础、连打字都慢，跟得上吗？</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq__a">
+            <p>我们的低学段从图形化 + 游戏化切入，不依赖打字速度。每天的产出都可见，让"第一次成就感"成为持续学习的燃料。</p>
+          </div>
+        </li>
+
+        <li class="faq__item" data-reveal>
+          <button class="faq__q" aria-expanded="false">
+            <span>会不会让孩子更依赖 AI，不愿思考了？</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq__a">
+            <p>我们把"AI 做了什么、我做了什么"写进每份作品的底部。强制的"手写终稿"和"反思三问"，恰恰是训练孩子<strong>凌驾于 AI 之上</strong>的判断力。</p>
+          </div>
+        </li>
+
+        <li class="faq__item" data-reveal>
+          <button class="faq__q" aria-expanded="false">
+            <span>这跟少儿编程、机器人课有什么不同？</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq__a">
+            <p>前者是"学工具"，我们是"养素养"。少儿编程往往停在"能做出小游戏"，我们要求孩子经历<strong>需求 → 数据 → 模型 → 界面 → 伦理答辩</strong>的完整闭环，直接对标国务院"人工智能+"的能力导向。</p>
+          </div>
+        </li>
+
+        <li class="faq__item" data-reveal>
+          <button class="faq__q" aria-expanded="false">
+            <span>有竞赛/升学背书吗？</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq__a">
+            <p>我们不以竞赛为主要导向，但每位孩子走出营地都会带走一份<strong>真实的作品集</strong>（GitHub + 视频路演 + 文档）——这是越来越多高校与创新班看重的材料。也可按需衔接科技创新大赛、强基计划材料准备。</p>
+          </div>
+        </li>
+
+        <li class="faq__item" data-reveal>
+          <button class="faq__q" aria-expanded="false">
+            <span>家长能看到学习过程吗？</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq__a">
+            <p>是。每期营地都会开通家长端的"学习档案袋"：每天有反思记录、有作品迭代截图、有导师点评。结营时有家长开放日 + 路演。</p>
+          </div>
+        </li>
+
+        <li class="faq__item" data-reveal>
+          <button class="faq__q" aria-expanded="false">
+            <span>不满意可以退款吗？</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq__a">
+            <p>营地开营 <strong>7 天内任意理由可全额退款</strong>，无解释义务。我们用产品力和服务力说话。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="enroll">
+      <div class="cta__inner">
+        <div class="cta__sticker">🎁 限时福利</div>
+        <h2 class="cta__title" data-reveal>
+          预约免费试听，<br />
+          价值 <em>¥399</em> 一对一学习规划
+        </h2>
+        <p class="cta__lede" data-reveal>
+          留下联系方式，我们会在 24 小时内联系你，发送：<br />
+          ① 完整课表 PDF ② 上一期营地纪录片 ③ 本期剩余名额
+        </p>
+
+        <form class="cta__form" data-reveal id="enrollForm" novalidate>
+          <label class="cta__field">
+            <span>家长称呼</span>
+            <input type="text" name="name" placeholder="请填写" required />
+          </label>
+          <label class="cta__field">
+            <span>联系方式</span>
+            <input type="tel" name="phone" placeholder="手机号 / 微信" required />
+          </label>
+          <label class="cta__field cta__field--select">
+            <span>孩子学段</span>
+            <select name="stage" required>
+              <option value="">请选择</option>
+              <option>6–8 岁 · 小学低段</option>
+              <option>9–12 岁 · 小学高段</option>
+              <option>12–15 岁 · 初中</option>
+              <option>15–18 岁 · 高中</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn--primary btn--lg cta__submit">
+            <span>🎁 免费领取课表 & 试听</span>
+          </button>
+        </form>
+
+        <p class="cta__micro" id="enrollStatus" aria-live="polite"></p>
+
+        <ul class="cta__trust">
+          <li>✅ 无任何强制消费</li>
+          <li>✅ 24 小时内专属顾问联系</li>
+          <li>✅ 开营 7 天无理由退款</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="foot" id="contact">
+    <div class="foot__top">
+      <div class="foot__brand-col">
+        <a href="#top" class="foot__brand">
+          <span class="foot__mark">🦞</span>
+          <span class="foot__name">小龙虾 AI 编程营</span>
+        </a>
+        <p class="foot__tagline">面向 6–18 岁的 AI 编程全栈营地<br />教研驱动 · 政策对齐 · 不以竞赛为导向</p>
+        <div class="foot__social">
+          <a aria-label="微信公众号" title="微信公众号" href="#">💬</a>
+          <a aria-label="小红书" title="小红书" href="#">📕</a>
+          <a aria-label="抖音" title="抖音" href="#">🎵</a>
+          <a aria-label="B 站" title="B 站" href="#">📺</a>
+        </div>
+      </div>
+
+      <nav class="foot__nav">
+        <div>
+          <p>课程</p>
+          <a href="#courses">三门课</a>
+          <a href="#curriculum">成长路径</a>
+          <a href="#sample">课表示例</a>
+          <a href="#projects">学员作品</a>
+        </div>
+        <div>
+          <p>关于我们</p>
+          <a href="#faculty">师资</a>
+          <a href="#safety">安全合规</a>
+          <a href="#faq">常见问题</a>
+        </div>
+        <div>
+          <p>合作</p>
+          <a href="#">学校共建</a>
+          <a href="#">研学基地</a>
+          <a href="#enroll">家庭报名</a>
+          <a href="tel:400-000-0000">400-000-0000</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="foot__bottom">
+      <p>© <span id="year"></span> 小龙虾 AI 编程营 · Crayfish AI Camp</p>
+      <p class="foot__legal">
+        本站内容引用文件均为国家公开政策，仅用于教育目的解读；
+        未成年人 AI 使用严格遵循教育部《中小学生成式人工智能使用指南（2025 年版）》。
+      </p>
+    </div>
+  </footer>
+
+  <!-- 悬浮 CTA -->
+  <a class="fab" href="#enroll" aria-label="预约免费试听">
+    <span class="fab__emoji">🎁</span>
+    <span class="fab__text">
+      <strong>免费试听</strong>
+      <em>价值 ¥399</em>
+    </span>
+  </a>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
