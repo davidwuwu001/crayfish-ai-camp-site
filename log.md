@@ -4,6 +4,36 @@
 
 ---
 
+## 2026-04-18 · 部署 · Vercel CLI + GitHub 仓库
+
+**触发**：用户请求「帮我把这这个项目帮我部署到 vercel 吧，用 vercel cli 很心动」。
+
+### 结果
+| 项 | 值 |
+|----|-----|
+| Vercel 生产域名 | https://crayfish-ai-camp-site.vercel.app |
+| Vercel 项目名 | `crayfish-ai-camp-site`（因本地文件夹名含中文/空格，CLI 需显式合法项目名） |
+| GitHub 仓库 | https://github.com/davidwuwu001/crayfish-ai-camp-site |
+
+### 本地操作说明
+- 已在项目目录执行 `vercel --prod --yes --name crayfish-ai-camp-site`，CLI 自动创建 `.vercel/` 链接并写入 `.gitignore`（不提交链接信息到仓库）。
+- 项目目录内新建独立 `git` 仓库并完成首提交与 `gh repo create` 推送。
+
+### 以后更新线上
+```bash
+cd "/Users/Zhuanz/Documents/project/AI 编程课程"
+vercel --prod --yes
+```
+
+### 改动文件
+| 文件 | 改动 |
+|------|------|
+| `.gitignore` | 新增（由 Vercel CLI 写入忽略 `.vercel`） |
+| `log.md` | 追加本条 |
+| `README.md` | 补充 Vercel 部署小节 |
+
+---
+
 ## 2026-04-18 · v0.2.0 · 官网改版（吸收行业最佳）
 
 **触发**：用户反馈「这个页面不太行，去学习一下 编程猫、童程童美、西瓜编程的网站风格，吸收他们的亮点」

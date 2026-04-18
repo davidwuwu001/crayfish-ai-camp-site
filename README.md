@@ -82,6 +82,19 @@ python3 -m http.server 8080
 3. Settings → Pages → Branch 选 `main` / root
 4. 等 1–2 分钟就能拿到 `https://<你>.github.io/<仓库>` 访问
 
+### 部署到 Vercel（CLI）
+
+本仓库已与 Vercel 项目 `crayfish-ai-camp-site` 对齐；**生产环境**：https://crayfish-ai-camp-site.vercel.app
+
+```bash
+# 全局已安装 Vercel CLI 时（或改用 npx vercel）
+cd "/path/to/本仓库"
+vercel login          # 首次在本机登录
+vercel --prod --yes   # 推送到生产（若本地文件夹名含中文，首次可用 --name your-ascii-name）
+```
+
+说明：Vercel 的项目名只能用小写字母、数字和 `.-_`。若克隆仓库到新目录后需重新链接，在项目根执行 `vercel link` 即可。
+
 ---
 
 ## 📁 文件结构
